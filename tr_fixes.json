@@ -1,8 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "note": "Fixes for Google's quick translation. d: the language translated from (my/ja). if: text the original must contain; ifStart: the original must start with it. find → to in the translation; start: only at its beginning. Newer copy online: jpmm-dic-data/tr_fixes.json with a higher version.",
   "fixes": [
     {"d": "my", "if": "သူဌေး", "ifStart": true, "find": "上司、", "start": true, "to": "社長、"},
-    {"d": "my", "if": "သူဌေး", "ifStart": true, "find": "上司さん、", "start": true, "to": "社長、"}
+    {"d": "my", "if": "သူဌေး", "ifStart": true, "find": "上司さん、", "start": true, "to": "社長、"},
+    {"d": "ja", "if": "送っ", "find": "ပစ်ချ", "to": "လိုက်ပို့"}
   ]
 }
